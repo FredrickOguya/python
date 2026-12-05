@@ -1,30 +1,32 @@
-# Please write a program which asks 
-# for the user's age. If the age is not plausible, 
-# that is, it is under 5 or something that can't be an
-# actual human age, the program should print out a comment.
+# Please write a program which asks for the user's name. 
+# If the name is Huey, Dewey or Louie, the program should 
+# recognise 
+# the user as one of Donald Duck's nephews.
 
-# Have a look at the examples of expected behaviour below 
-# to figure out which comment is applicable in each case.
+# In a similar fashion, if the name is Morty or Ferdie, 
+# 
+# the program should recognise the user as one of Mickey 
+# Mouse's nephews.
 
-# Sample output
-# What is your age? 13
-# Ok, you're 13 years old
-
-# Sample output
-# What is your age? 2
-# I suspect you can't write quite yet...
+# Some examples:
 
 # Sample output
-# What is your age? -4
-# That must be a mistake
+# Please type in your name: Morty
+# I think you might be one of Mickey Mouse's nephews.
 
-# 1
-# # Write your solution here
+# Sample output
+# Please type in your name: Huey
+# I think you might be one of Donald Duck's nephews.
 
-age = int(input("What is your age? "))
-if age < 0:
-  print("That must be a mistake")
-elif age < 5:
-  print("I suspect you can't write quite yet...")
+# Sample output
+# Please type in your name: Ken
+# You're not a nephew of any character I know of.
+
+name = input("Please type in your name: ")
+
+if name == "Huey" or name == "Dewey" or name == "Louie":
+  print("I think you might be Donald Duck's nephews.")
+elif name == "Morty" or name == "Ferdie":
+  print("I think you might be Mickey Mouse's nephews")
 else:
-  print("Ok, you're 13 years old")
+  print("You're not a nephew of any character I know of.")
