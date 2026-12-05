@@ -1,14 +1,19 @@
 # Write your solution here
-tries = 0
+# Write your solution here
+year = int(input("Please type in a year: "))
+
+inpYear = year
+leap_year = False
+
 while True:
-    pin = input("PIN: ")
-    if pin == "4321":
-        tries = tries + 1
-        if tries == 1:
-            print("Correct! It only took you one single attempt!")
-        else:
-            print(f"Correct! It took you {tries} attempts")
-        break
-    else:
-      print("Wrong")
-      tries = tries + 1
+  year = year + 1
+  if year % 100 == 0:
+    if year %400 == 0:
+      leap_year = True
+      break
+  elif year % 4 == 0:
+    leap_year = True
+    break
+
+if leap_year:
+  print(f"The next leap year after {inpYear}  is {year}")
