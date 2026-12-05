@@ -1,18 +1,7 @@
-points = int(input("Grade: How many points [0-100]"))
-
-if points < 0:
-  print("Grade: impossible!")
-elif points < 49 and points > 0:
-  print("Grade: fail")
-elif points > 49 and points < 60:
-  print("Grade: 1")
-elif points > 59 and points < 70:
-  print("Grade: 2")
-elif points > 69 and points < 80:
-  print("Grade: 3")
-elif points > 79 and points < 90:
-  print("Grade: 4")
-elif points > 89 and points < 101:
-  print("Grade: 5")
-else:
-  print("Grade: impossible!")
+number = int(input("Number: "))
+if number % 3 == 0 and number % 15 == 0:
+  print("FizzBuzz")
+elif number % 3 == 0:
+  print("Fizz")
+elif number % 5 == 0:
+  print("Buzz")
