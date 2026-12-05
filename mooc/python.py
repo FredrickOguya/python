@@ -1,32 +1,18 @@
-# Please write a program which asks for the user's name. 
-# If the name is Huey, Dewey or Louie, the program should 
-# recognise 
-# the user as one of Donald Duck's nephews.
+points = int(input("Grade: How many points [0-100]"))
 
-# In a similar fashion, if the name is Morty or Ferdie, 
-# 
-# the program should recognise the user as one of Mickey 
-# Mouse's nephews.
-
-# Some examples:
-
-# Sample output
-# Please type in your name: Morty
-# I think you might be one of Mickey Mouse's nephews.
-
-# Sample output
-# Please type in your name: Huey
-# I think you might be one of Donald Duck's nephews.
-
-# Sample output
-# Please type in your name: Ken
-# You're not a nephew of any character I know of.
-
-name = input("Please type in your name: ")
-
-if name == "Huey" or name == "Dewey" or name == "Louie":
-  print("I think you might be Donald Duck's nephews.")
-elif name == "Morty" or name == "Ferdie":
-  print("I think you might be Mickey Mouse's nephews")
+if points < 0:
+  print("Grade: impossible!")
+elif points < 49 and points > 0:
+  print("Grade: fail")
+elif points > 49 and points < 60:
+  print("Grade: 1")
+elif points > 59 and points < 70:
+  print("Grade: 2")
+elif points > 69 and points < 80:
+  print("Grade: 3")
+elif points > 79 and points < 90:
+  print("Grade: 4")
+elif points > 89 and points < 101:
+  print("Grade: 5")
 else:
-  print("You're not a nephew of any character I know of.")
+  print("Grade: impossible!")
