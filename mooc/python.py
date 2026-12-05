@@ -1,33 +1,30 @@
-# Python comparison operators can also be used on strings. String a is smaller than string b if it comes alphabetically before b. Notice however that the comparison is only reliable if
+# Please write a program which asks 
+# for the user's age. If the age is not plausible, 
+# that is, it is under 5 or something that can't be an
+# actual human age, the program should print out a comment.
 
-# the characters compared are of the same case, i.e. both UPPERCASE or both lowercase
-# only the standard English alphabet of a to z, or A to Z, is used.
-# Please write a program which asks the user for two words. The program should then print out whichever of the two comes alphabetically last.
-
-# You can assume all words will be typed in lowercase entirely.
-
-# Some examples of expected behaviour:
+# Have a look at the examples of expected behaviour below 
+# to figure out which comment is applicable in each case.
 
 # Sample output
-# Please type in the 1st word: car
-# Please type in the 2nd word: scooter
-# scooter comes alphabetically last.
+# What is your age? 13
+# Ok, you're 13 years old
 
 # Sample output
-# Please type in the 1st word: zorro
-# Please type in the 2nd word: batman
-# zorro comes alphabetically last.
+# What is your age? 2
+# I suspect you can't write quite yet...
 
 # Sample output
-# Please type in the 1st word: python
-# Please type in the 2nd word: python
-# You gave the same word twice.
+# What is your age? -4
+# That must be a mistake
 
-first = input("Please type in the 1st word: ")
-second = input("please type in the 2nd word: ")
-if first > second:
-  print(f"{first} comes alphabetically last")
-elif second > first:
-  print(f"{second} comes alphabetically last")
+# 1
+# # Write your solution here
+
+age = int(input("What is your age? "))
+if age < 0:
+  print("That must be a mistake")
+elif age < 5:
+  print("I suspect you can't write quite yet...")
 else:
-  print("You gave the same word twice")
+  print("Ok, you're 13 years old")
