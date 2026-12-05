@@ -1,34 +1,33 @@
-# Please write a program which asks for the 
-# names and ages of two persons. The program should 
-# then print out the name of the elder.
+# Python comparison operators can also be used on strings. String a is smaller than string b if it comes alphabetically before b. Notice however that the comparison is only reliable if
+
+# the characters compared are of the same case, i.e. both UPPERCASE or both lowercase
+# only the standard English alphabet of a to z, or A to Z, is used.
+# Please write a program which asks the user for two words. The program should then print out whichever of the two comes alphabetically last.
+
+# You can assume all words will be typed in lowercase entirely.
 
 # Some examples of expected behaviour:
 
 # Sample output
-# Person 1:
-# Name: Alan
-# Age: 26
-# Person 2:
-# Name: Ada
-# Age: 27
-# The elder is Ada
+# Please type in the 1st word: car
+# Please type in the 2nd word: scooter
+# scooter comes alphabetically last.
 
 # Sample output
-# Person 1:
-# Name: Bill
-# Age: 1
-# Person 2:
-# Name: Jean
-# Age: 1
-# Bill and Jean are the same age
-name1 = input("Person 1: \nName: ")
-age1 = int(input("Age: "))
-name2 = input("Person 2: \nName: ")
-age2 = int(input("Age: "))
+# Please type in the 1st word: zorro
+# Please type in the 2nd word: batman
+# zorro comes alphabetically last.
 
-if age1 > age2:
-  print(f"The elder is {name1}")
-elif age2 > age1:
-  print(f"The elder is {name2}")
+# Sample output
+# Please type in the 1st word: python
+# Please type in the 2nd word: python
+# You gave the same word twice.
+
+first = input("Please type in the 1st word: ")
+second = input("please type in the 2nd word: ")
+if first > second:
+  print(f"{first} comes alphabetically last")
+elif second > first:
+  print(f"{second} comes alphabetically last")
 else:
-  print(f"{name1} and {name2} are the same age")
+  print("You gave the same word twice")
