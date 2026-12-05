@@ -1,9 +1,14 @@
-
-password = input("password: ")
+# Write your solution here
+tries = 0
 while True:
-  confirm = input("Repeat password: ")
-  if confirm == password:
-    print("User account created!")
-    break
-  else:
-    print("They do not match!")
+    pin = input("PIN: ")
+    if pin == "4321":
+        tries = tries + 1
+        if tries == 1:
+            print("Correct! It only took you one single attempt!")
+        else:
+            print(f"Correct! It took you {tries} attempts")
+        break
+    else:
+      print("Wrong")
+      tries = tries + 1
