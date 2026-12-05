@@ -1,30 +1,34 @@
-# Please write a program which asks for two integer 
-# numbers. The program should then print out whichever 
-# is greater. If the numbers are equal, the program 
-# should print a different message.
+# Please write a program which asks for the 
+# names and ages of two persons. The program should 
+# then print out the name of the elder.
 
 # Some examples of expected behaviour:
 
 # Sample output
-# Please type in the first number: 5
-# Please type in another number: 3
-# The greater number was: 5
+# Person 1:
+# Name: Alan
+# Age: 26
+# Person 2:
+# Name: Ada
+# Age: 27
+# The elder is Ada
 
 # Sample output
-# Please type in the first number: 5
-# Please type in another number: 8
-# The greater number was: 8
+# Person 1:
+# Name: Bill
+# Age: 1
+# Person 2:
+# Name: Jean
+# Age: 1
+# Bill and Jean are the same age
+name1 = input("Person 1: \nName: ")
+age1 = int(input("Age: "))
+name2 = input("Person 2: \nName: ")
+age2 = int(input("Age: "))
 
-# Sample output
-# Please type in the first number: 5
-# Please type in another number: 5
-# The numbers are equal!
-
-first = int(input("Please type in the first number: "))
-second = int(input("Please type in another number: "))
-if first > second:
-  print(f"The greater number was: {first}")
-elif second > first:
-  print(f"The greater number was: {second}")
+if age1 > age2:
+  print(f"The elder is {name1}")
+elif age2 > age1:
+  print(f"The elder is {name2}")
 else:
-  print("The numbers are equal")
+  print(f"{name1} and {name2} are the same age")
