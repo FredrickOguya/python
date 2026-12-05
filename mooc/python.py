@@ -1,8 +1,19 @@
-number = int(input("Please type in a number: "))
-if number>100:
-  print("The number was greater than one hundred")
-  number = number - 100
-  print("Now its value has decreased by one hundred")
-  print(f"Its value is now {number}")
-print(f"{number} must be my lucky number!")
-print("Have a nice day!")
+
+# Please write a program which asks the user for a word and then prints out the number of characters, if there was more than one typed in.
+
+# Examples of expected behaviour:
+
+# Sample output
+# Please type in a word: hey
+# There are 3 letters in the word hey
+# Thank you!
+
+# Sample output
+# Please type in a word: banana
+# There are 6 letters in the word banana
+# Thank you!
+
+word = input("Please type in a word: ")
+if len(word) > 1:
+  print(f"There are {len(word)} letters in the word {word}")
+print("Thank you!")
