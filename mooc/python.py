@@ -1,19 +1,18 @@
 # Write your solution here
-# Write your solution here
-year = int(input("Please type in a year: "))
-
-inpYear = year
-leap_year = False
-
+print("Please type in integer numbers. Type in 0 to finish.")
+count = 0
+sum = 0
+positive = 0
+negative = 0
 while True:
-  year = year + 1
-  if year % 100 == 0:
-    if year %400 == 0:
-      leap_year = True
-      break
-  elif year % 4 == 0:
-    leap_year = True
+  number = int(input("Number: "))
+  if number == 0:
     break
-
-if leap_year:
-  print(f"The next leap year after {inpYear}  is {year}")
+  if number > 0:
+    positive += 1
+  else:
+    negative += 1
+  count += 1
+  sum += number
+  mean = sum / count
+print(f"... the program asks for numbers\nNumbers typed in {count}\nThe sum of the numbers is {sum}\nThe mean of the numbers is {mean}\nPositive numbers {positive}\nNegative numbers {negative}")
