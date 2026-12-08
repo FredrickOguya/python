@@ -1,7 +1,6 @@
 # Fix the program
-print("Are you ready?")
-number = int(input("Please type in a number: "))
-while number != 0:
-    print(number)
-    number = number - 1
-print("Now!")
+number = int(input("Upper limi5: "))
+initial = 1
+while number != initial:
+  print(initial)
+  initial = initial + 1
