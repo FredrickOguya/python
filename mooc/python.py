@@ -1,6 +1,6 @@
-# Fix the program
-number = int(input("Upper limi5: "))
-initial = 1
-while number != initial:
+upper_limit = int(input("Upper limit"))
+initial = 1;
+
+while initial <= upper_limit:
   print(initial)
-  initial = initial + 1
+  initial = initial * 2
