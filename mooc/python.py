@@ -1,7 +1,9 @@
-upper_limit = int(input("Upper limit: "))
-base = int(input("Base: "))
-initial = 1;
+total = 0
+number = 1
 
-while initial <= upper_limit:
-  print(initial)
-  initial = initial * base
+limit = int(input("Limit: "))
+
+while total < limit:
+  total += number
+  number += 1
+print(total)
