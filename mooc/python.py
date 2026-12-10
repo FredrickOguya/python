@@ -1,7 +1,9 @@
-i = 1
-
 string = input("Please type in string: ")
 
-while i < len(string) + 1:
-  print(string[0: i])
-  i += 1
+
+i = len(string) + 1
+
+
+while i > 0:
+  print(string[i: len(string) + 1] )
+  i -= 1
