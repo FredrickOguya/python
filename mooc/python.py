@@ -1,7 +1,5 @@
-width = int(input("Width: "))
-height = int(input("Height: "))
-i = 0
-
-while i < height:
-  print("#" * width)
-  i+=1
+string = "initial"
+while len(string)!= 0:
+  string = input("Please type in a string: ")
+  print(string)
+  print("-" * len(string))
