@@ -1,4 +1,6 @@
-string = input("Please type in a string: ")
-count = 20 - len(string)
+word = input("Word: ")
+space = 28 - len(word)
 
-print("*" * count + string)
+print("*" * 30)
+print("*" + " " * int(space/2) + word + " " * (space - int(space/2)) + "*")
+print("*" * 30)
