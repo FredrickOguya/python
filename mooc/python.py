@@ -1,14 +1,6 @@
-string = input("Please type in a string: ")
+string = input("Please type in a word: ")
+char = input("Please type in a character: ")
 
-if "a" in string:
-  print("a found")
-else:
-  print("a not found")
-if "e" in string:
-  print("e found")
-else:
-  print("e not found")
-if "o" in string:
-  print("o found")
-else:
-  print("o not")
+for i in range(len(string)):
+  if string[i] == char and i + 3 <= len(string):
+    print(string[i: i+3])
