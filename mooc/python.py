@@ -1,5 +1,4 @@
-string = "initial"
-while len(string)!= 0:
-  string = input("Please type in a string: ")
-  print(string)
-  print("-" * len(string))
+string = input("Please type in a string: ")
+count = 20 - len(string)
+
+print("*" * count + string)
