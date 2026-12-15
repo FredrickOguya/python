@@ -1,10 +1,14 @@
 number = int(input("Please type in a number: "))
-init = 1
-while init <= number:
-    if init == number:
+
+start = 1
+while start <= number:
+    if number == 1:
+        print(number)
         break
-    print(f"{init+1}")
-    print(f"{init}")
-    init += 2
-if number % 2 == 1:
+    print(start)
     print(number)
+    start += 1
+    number -= 1
+    if start == number:
+        print(start)
+        break
