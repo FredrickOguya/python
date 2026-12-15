@@ -1,9 +1,8 @@
-number = int(input("Please type in a number: "))
-i = 1
+sentence = input("Please type in a sentence: ")
 
-while i <= number:
-    multiplier = 1
-    while multiplier <= number:
-        print(f"{i} X {multiplier}")
-        multiplier += 1
-    i+=1
+count = 0
+print(sentence[0])
+while count < len(sentence):
+    if(sentence[count] == " "):
+        print(sentence[count+1])
+    count+=1
